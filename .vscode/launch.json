@@ -6,6 +6,21 @@
       "name": "Development server",
       "request": "launch",
       "type": "node-terminal"
+    },
+    {
+      "name": "Firefox : Profil Dev",
+      "type": "firefox",
+      "request": "launch",
+      "reAttach": true,
+      "url": "http://localhost:4321",
+      "webRoot": "${workspaceFolder}",
+      "profileDir": "/home/thomas/.config/mozilla/firefox/WI8gs2sQ.Profil 1/"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "🚀 Astro + Firefox Dev",
+      "configurations": ["Development server", "Firefox : Profil Dev"]
     }
   ]
 }
